@@ -1,0 +1,14 @@
+This file represents a network packet capture (.pcap file) that would typically be analyzed with Wireshark.
+
+Content of a typical .pcap file might include:
+-   **Packet Headers:** Information about source/destination IP, ports, MAC addresses, protocols (Ethernet, IP, TCP, UDP, HTTP, DNS, etc.).
+-   **Packet Data:** The actual data payload transmitted over the network.
+-   **Timestamps:** When each packet was captured.
+
+For this project, imagine this .pcap file contains:
+-   DNS queries and responses from a client (e.g., 192.168.10.15) to a DNS server (e.g., 192.168.10.10).
+-   Several instances of DNS queries timing out or experiencing retransmissions.
+-   Some HTTP traffic from the client attempting to access web resources.
+-   Potentially some ARP traffic or ICMP messages.
+
+If you had access to the actual .pcap file, you would open it in Wireshark and apply various display filters (e.g., `dns`, `ip.addr == 192.168.10.15`, `tcp.port == 80`) to perform the analysis described in the `Analysis_Report.md`.
